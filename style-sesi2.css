@@ -1,0 +1,62 @@
+body {
+font-family: Arial, sans-serif;
+margin: 20px;
+background-color: cornsilk;
+}
+
+h1 {
+text-align: center;
+}
+
+form {
+max-width: 500px;
+margin: auto;
+background: white;
+padding: 20px;
+border-radius: 8px;
+}
+
+label {
+display: block;
+margin-top: 25px;
+font-weight: bold;
+}
+
+input, select, textarea {
+width: 100%;
+padding: 8px;
+margin-top: 5px;
+border: 1px solid gray;
+border-radius: 5px;
+}
+
+.checkbox-group, .radio-group {
+display: flex;
+flex-wrap: wrap;
+gap: 15px 25px;  
+margin-bottom: 20px;
+margin-top: 5px;
+}
+
+.checkbox-group label, .radio-group label {
+font-weight: normal;
+display: flex;
+align-items: center;
+gap: 6px;
+cursor: pointer;
+}
+
+button {
+margin-top: 20px;
+padding: 10px;
+background: blue;
+color: white;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+width: 100%;
+}
+
+button:hover {
+background: darkblue;
+}
